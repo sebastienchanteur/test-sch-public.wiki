@@ -1,3 +1,3 @@
 Welcome to the test-sch-public wiki!
 
-Access to page 2
+[Vers Page 2](https://github.com/sebastienchanteur/test-sch-public/wiki/Page-2)
